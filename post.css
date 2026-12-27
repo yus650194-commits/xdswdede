@@ -1,0 +1,55 @@
+.content h3{margin:28px 0 12px}
+.content hr{border:0;width:100%;height:1px;background:var(--red);margin:32px 0}
+.content blockquote{border:0;border-left:3px solid var(--red);background:var(--panel);padding:16px 20px;margin:18px 0}
+.gp{padding:22px;cursor:default}
+.gp h3{color:#fff;font-size:18px;margin:0 0 2px}
+.gp .content{margin-top:14px;text-align:left}
+.card.gp .content p{display:block;overflow:visible;font-size:14px;color:var(--text)}
+/* 글쓰기 버튼과 팝업 */
+.top .write{width:34px;height:34px;flex:none;padding:0;margin-left:auto;display:flex;align-items:center;justify-content:center;color:var(--red);cursor:pointer}
+.top .search+.write{margin-left:0}
+.top .write+.menu{margin-left:-8px}
+.write:hover{border-color:var(--red);color:#fff}
+dialog.ed{margin:auto;width:min(760px,calc(100% - 24px));max-height:90vh;overflow:auto;padding:0 20px 24px;background:var(--bg);color:var(--text);border:1px solid var(--line)}
+dialog.ed::backdrop{background:rgba(0,0,0,.75)}
+.ed-head{display:flex;justify-content:space-between;align-items:center;padding:14px 0 0;color:#fff}
+.ed-head button{border:0;font-size:24px;cursor:pointer}
+.ed option{background:var(--panel)}
+.ed input,.ed select{background:var(--panel);border:1px solid var(--line);color:#fff;padding:10px 12px;font:inherit;font-size:14px;width:100%}
+.ed label{display:block;font-size:12px;color:var(--dim);margin:14px 0 4px}
+.ed .tools{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:4px;padding:10px 0;margin-top:14px;border-bottom:1px solid var(--line)}
+.ed .tools button{min-width:40px;cursor:pointer}
+.ed button:hover{border-color:var(--red)}
+.ed #body{min-height:320px;background:var(--panel);border:1px solid var(--line);padding:20px;outline:none}
+.ed #body:focus{border-color:var(--red)}
+.ed .act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.ed .act button{cursor:pointer;padding:10px 18px}
+.ed #save{background:var(--red);border-color:var(--red);font-weight:700}
+.ed #msg{margin-top:12px;color:#fff;min-height:1.6em}
+.ed details{margin-top:28px;border:1px solid var(--line);padding:14px}.ed summary{cursor:pointer}
+.ed #list li{list-style:none;display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.ed #list span{flex:1;min-width:0}
+.feed-who .avatar{width:40px;height:40px;border-radius:50%;background:var(--line)}
+dialog.ed fieldset{border:1px solid var(--line);padding:14px;margin-top:16px}
+dialog.ed fieldset img{width:64px;height:64px;border-radius:50%}
+dialog.ed [hidden]{display:none}
+/* 02 전신 그림 위치: 숫자가 클수록 오른쪽 */
+.p01.p02 .p01-fig>i{transform:translateX(6%)}
+/* 발췌 */
+.content blockquote.excerpt{border:0;background:var(--panel);border-radius:8px;padding:24px 26px;margin:24px 0;line-height:1.9;overflow-wrap:anywhere}
+.content .excerpt .say{display:grid;grid-template-columns:minmax(4.5em,max-content) minmax(0,1fr);gap:16px;margin-bottom:10px}
+.content .excerpt .say b{color:#fff;max-width:8em}
+.content .excerpt .say+div:not(.say),.content .excerpt div:not(.say)+.say{margin-top:24px}
+.content .excerpt cite{display:block;margin-top:18px;font-style:normal;font-size:12px;color:var(--dim);text-align:right}
+#body blockquote.excerpt,.feed-body blockquote.excerpt{border:1px solid var(--line)}
+.ed .tools .clr{display:flex;align-items:center;gap:6px;margin:0;padding:0 8px;border:1px solid var(--line)}
+.ed .tools .clr input{width:28px;height:24px;padding:0;border:0;cursor:pointer}
+.ed textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:#fff;padding:10px 12px;font:inherit;font-size:14px}
+.post .content img,#body img{display:block;max-width:100%;height:auto;margin:16px auto;border-radius:4px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:300;width:max-content;max-width:90%;padding:12px 18px;background:var(--panel);border:1px solid var(--red);color:#fff;font-size:14px}
+/* 글 화면의 수정·삭제, 태그 */
+.post>h2 .own{display:inline-flex;gap:6px;margin-left:12px;vertical-align:middle}
+.post>h2 .own button{border:0;padding:2px 4px;font-size:12px;font-weight:400;color:var(--dim);cursor:pointer}
+.post>h2 .own button:hover{color:var(--red)}
+body.cat-gallery main .card .card-tags a,.post .peek-type a{background:#eceef0;color:#333}
+.post>h2{display:flex;align-items:center;gap:12px;overflow-wrap:anywhere}
+.post>h2 .own{margin-left:auto;flex:none}
